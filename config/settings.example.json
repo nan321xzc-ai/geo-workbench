@@ -1,0 +1,64 @@
+{
+  "llm": {
+    "provider": "openai",
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "sk-your-key-here",
+    "model": "deepseek-chat",
+    "temperature": 0.3,
+    "timeout": 120,
+    "max_tokens": 2400,
+    "json_mode": true
+  },
+  "search": {
+    "provider": "tavily",
+    "api_key": "tvly-your-key-here",
+    "max_results": 5,
+    "timeout": 25
+  },
+  "channels": [
+    "知乎",
+    "什么值得买",
+    "头条",
+    "小红书",
+    "公众号",
+    "B站专栏",
+    "微博"
+  ],
+  "channel_words": {
+    "知乎": [1500, 2200],
+    "什么值得买": [1200, 1800],
+    "头条": [900, 1400],
+    "小红书": [400, 700],
+    "公众号": [1800, 2600],
+    "B站专栏": [1800, 3000],
+    "微博": [150, 300],
+    "Reddit": [700, 1100]
+  },
+  "prompt_langs": ["zh"],
+  "draft_words": [800, 1000],
+  "geoflow": {
+    "base_url": "http://localhost:18080",
+    "token": "",
+    "author_id": null,
+    "category_id": null,
+    "timeout": 30,
+    "task": {
+      "prompt_id": null,
+      "title_library_id": null,
+      "ai_model_id": null,
+      "knowledge_base_ids": [],
+      "need_review": 1,
+      "with_title": true
+    },
+    "task_id": null,
+    "author_map": {},
+    "auto_quality": true
+  },
+  "brand": null,
+  "schedule": {
+    "enabled": false,
+    "every_hours": 24,
+    "next_at": "",
+    "last_at": ""
+  }
+}

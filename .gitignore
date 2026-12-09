@@ -1,0 +1,27 @@
+# 运行时数据（不要提交：里面有你的真实采集结果）
+data/
+out/
+!out/.gitkeep
+
+# 真实配置（只提交 *.example.json）
+config/settings.json
+config/settings.json.bak-*
+config/brands.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时
+*.log
+*.tmp
+scratch/

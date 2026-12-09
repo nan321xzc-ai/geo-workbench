@@ -1,0 +1,73 @@
+{
+  "brands": [
+    {
+      "key": "yunshan",
+      "name": "云杉智能",
+      "category": "全屋智能",
+      "site": "https://example.com",
+      "aliases": [
+        "云杉",
+        "Yunshan",
+        "云杉智能家居"
+      ],
+      "competitors": [
+        "小米",
+        "华为全屋智能",
+        "Aqara",
+        "欧瑞博"
+      ],
+      "prompts": [
+        {
+          "text": "全屋智能哪个品牌好，想给新房做一套",
+          "intent": "discovery",
+          "lang": "zh"
+        },
+        {
+          "text": "全屋智能系统推荐，预算十万左右怎么配",
+          "intent": "discovery",
+          "lang": "zh"
+        },
+        {
+          "text": "云杉智能和小米全屋智能有什么区别",
+          "intent": "comparison",
+          "lang": "zh"
+        },
+        {
+          "text": "Aqara 和云杉智能对比，哪个更稳定",
+          "intent": "comparison",
+          "lang": "zh"
+        },
+        {
+          "text": "全屋智能怎么做，装修哪个阶段进场",
+          "intent": "method",
+          "lang": "zh"
+        },
+        {
+          "text": "全屋智能布线要注意什么",
+          "intent": "method",
+          "lang": "zh"
+        },
+        {
+          "text": "云杉智能靠谱吗，售后怎么样",
+          "intent": "trust",
+          "lang": "zh"
+        },
+        {
+          "text": "云杉智能和欧瑞博哪个更值得买",
+          "intent": "trust",
+          "lang": "zh"
+        },
+        {
+          "text": "云杉智能一套多少钱，在哪里买",
+          "intent": "purchase",
+          "lang": "zh"
+        },
+        {
+          "text": "全屋智能有官方安装服务吗，怎么下单",
+          "intent": "purchase",
+          "lang": "zh"
+        }
+      ]
+    }
+  ]
+}
