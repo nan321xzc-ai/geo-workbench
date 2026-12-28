@@ -1,4 +1,23 @@
-# GEO 工作台
+# GEO 工作台 · geo-workbench
+
+> **English:** An open-source, self-hosted **GEO (generative engine optimization)**
+> workbench. It samples what AI assistants actually answer about your brand
+> (search first, then ask), measures mention rate / share of model / rank,
+> attributes the gap to competitors, and drafts per-channel content —
+> **never publishing without a human review**. Pure Python standard library
+> + SQLite, zero dependencies, no Docker, no SaaS, your data stays local.
+>
+> Quick start (Python 3.10+, nothing to `pip install`):
+> ```bash
+> git clone https://github.com/nan321xzc-ai/geo-workbench.git
+> cd geo-workbench
+> python -m geo init --fresh --demo   # offline demo data, no network, no cost
+> python -m geo serve --open          # dashboard at http://127.0.0.1:8765
+> ```
+
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![Zero dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 **开源、自托管、零依赖的 GEO（Generative Engine Optimization，生成式引擎优化）工作台。**
 
@@ -376,4 +395,3 @@ MIT。随便用、随便改、随便商用，不用署名。
 
 ---
 
-<sub>English: an open-source, self-hosted GEO (generative engine optimization) workbench — samples what AI assistants actually answer about your brand, attributes the gap to competitors, drafts content per channel, and never publishes without a human. Pure Python standard library, SQLite, no third-party services.</sub>
