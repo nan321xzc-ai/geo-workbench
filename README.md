@@ -1,5 +1,7 @@
 # GEO 工作台 · geo-workbench
 
+**👉 [在线演示](https://nan321xzc-ai.github.io/geo-workbench/)**（Mock 演示数据，点开就能看看板长什么样；完整功能 clone 后本地运行）
+
 > **English:** An open-source, self-hosted **GEO (generative engine optimization)**
 > workbench. It samples what AI assistants actually answer about your brand
 > (search first, then ask), measures mention rate / share of model / rank,

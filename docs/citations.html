@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>AI 信源 · GEO 工作台</title>
+<link rel="stylesheet" href="app.css"></head>
+<body data-brand="yunshan" data-parent="" data-flash="" data-watch="0" data-role="admin"><div style="background:#f59e0b;color:#111;padding:10px 16px;font:600 14px/1.5 system-ui;text-align:center">在线演示 · 内置 Mock 演示数据，按钮不执行。完整功能请 clone 后本地运行：<a href="https://github.com/nan321xzc-ai/geo-workbench" style="color:#111">github.com/nan321xzc-ai/geo-workbench</a></div>
+<div class="app">
+<aside class="side" id="side"><a class="logo" href="index.html"><i>G</i><div><b>GEO 工作台</b><small>本地 · 数据在 data/geo.db</small></div></a><div class="brandbox"><span>当前品牌</span><b>云杉智能</b></div><nav id="nav" aria-label="主导航"><div class="ind" id="navInd"></div><div class="ng">监测</div><a class="" href="index.html">工作台</a><a class="" href="index.html" title="演示版未包含此页">问题库<em>10</em></a><a class="" href="index.html" title="演示版未包含此页">运行记录<i class="live" id="navLive"></i></a><a class="" href="overview.html">概览</a><div class="ng">分析</div><a class="" href="gaps.html">缺口</a><a class="" href="diagnosis.html">诊断</a><a class="on" href="citations.html">AI 信源</a><div class="ng">内容</div><a class="" href="index.html" title="演示版未包含此页">草稿</a><a class="" href="index.html" title="演示版未包含此页">GEOFlow</a><div class="ng">系统</div><a class="" href="index.html" title="演示版未包含此页">设置</a></nav><div class="sched" id="sched"><div class="sc-row"><i class="dot"></i><span>定时</span><b>关</b><button class="btn sm" data-act="sched-open" type="button">开启</button></div><div class="sc-next">开启后按间隔自动跑一轮</div><form class="pop" id="schedPop" method="post" action="/actions/schedule" role="dialog" aria-label="定时设置"><input type="hidden" name="op" value="on"><input type="hidden" name="next" value="/citations"><input type="hidden" name="brand" value="yunshan"><label for="schedEvery">间隔</label><select id="schedEvery" name="every_hours"><option value="6">每 6 小时</option><option value="12">每 12 小时</option><option value="24" selected>每 24 小时</option><option value="48">每 48 小时</option></select><label for="schedBrand">跑哪个品牌</label><select id="schedBrand" name="sbrand"><option value="yunshan" selected>云杉智能</option></select><label for="schedFull">范围</label><select id="schedFull" name="full"><option value="0" selected>只采集和分析</option><option value="1">采集 + 出草稿</option></select><div class="note">关掉服务窗口后定时就停了；要长期跑，请用 Windows 计划任务。</div><div style="display:flex;gap:8px;margin-top:12px"><button class="btn primary sm">开启定时</button><button class="btn sm ghost" type="button" data-act="sched-cancel">取消</button></div></form></div><div class="themesw"><span>外观</span><form method="post" action="/actions/theme"><input type="hidden" name="next" value="/citations"><input type="hidden" name="brand" value="yunshan"><button name="theme" value="dark" aria-pressed="true" title="深色主题" aria-label="深色主题"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z"/></svg></button><button name="theme" value="light" aria-pressed="false" title="浅色主题" aria-label="浅色主题"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M3.4 12.6l1.1-1.1M11.5 4.5l1.1-1.1"/></svg></button><button name="theme" value="system" aria-pressed="false" title="跟随系统主题" aria-label="跟随系统主题"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1.8" y="2.5" width="12.4" height="8.6" rx="1.5"/><path d="M5.5 13.8h5M8 11.1v2.7"/></svg></button></form></div><div class="side-foot">Ctrl K 搜索 · / 也可以</div></aside><div class="smask" id="smask" data-act="menu"></div>
+<div class="main">
+<header class="topbar">
+  <button class="btn icon ghost menu" data-act="menu" type="button" aria-label="打开导航"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h12M3 9h12M3 13h12"/></svg></button>
+  <nav class="crumbs" aria-label="当前位置"><span class="g">分析</span><span class="sep">/</span><span class="cur">AI 信源</span></nav>
+  <div class="tb-r"><button class="search" data-act="cmdk" type="button" aria-label="搜索或跳转"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+    <span class="t">搜索或跳转</span><kbd>Ctrl K</kbd></button></div>
+</header>
+<div class="jobstrip" id="jobstrip" aria-live="polite"><div class="in">
+  <i class="pulse"></i><b id="jobKind">任务</b><span class="badge" id="jobBrand"></span>
+  <span class="msg" id="jobMsg"></span><span class="pbar indet"><i id="jobBar"></i></span>
+  <span class="num faint" id="jobPct" style="min-width:40px;text-align:right"></span>
+</div></div>
+
+<main id="view"><div class="page"><header class="ph"><div class="ph-t"><div class=eb>分析</div><h1 class="h1">AI 信源</h1><p class=lead>让各 AI 平台用自带联网搜索回答问题库里的问题，记下它们实际引用了哪些网页。被引用多的网站，就是值得投稿的地方。</p></div><div class="ph-a"><form method="post" action="/actions/citations" class="inline"><input type="hidden" name="next" value="/citations"><input type="hidden" name="brand" value="yunshan"><select name="limit" aria-label="题数"><option value="10">10 题</option><option value="20">20 题</option><option value="200">全部</option></select> <button class="btn primary" data-kind="citations">开始检测</button></form></div></header><section class="panel emptybox"><h2 class="h2">还没有检测记录</h2><p>点右上角「开始检测」，先跑 10 题看看。</p><div class="ph-a"></div></section></div></main>
+<div class="foot">数据来自本地 SQLite（data/geo.db）· 指标口径见 README · v2 界面</div>
+</div></div>
+<div class="cmask" id="cmask"><div class="cmdk" role="dialog" aria-label="搜索或跳转">
+  <input id="cmdIn" placeholder="搜索页面、问题、草稿、批次…" autocomplete="off">
+  <div class="clist" id="clist"></div>
+  <div class="cfoot">↑ ↓ 选择 · Enter 打开 · Esc 关闭</div></div></div>
+<div class="cmask" id="confirmMask"><div class="dlg" role="alertdialog" aria-labelledby="confirmText">
+  <b class="h2">确认一下</b><p id="confirmText"></p>
+  <div class="row"><button class="btn ghost" id="confirmNo" type="button">取消</button>
+  <button class="btn primary" id="confirmOk" type="button">确定</button></div></div></div>
+<div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastAct" type="button"></button></div>
+<script src="app.js"></script>
+</body></html>
